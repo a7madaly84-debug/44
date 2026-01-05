@@ -1,0 +1,7 @@
+{
+  "name": "DawaaConnect - Drug Market & Discount Aggregator",
+  "description": "A comprehensive pharmaceutical platform connecting pharmacies and warehouses. Features include AI-powered drug list parsing from images/PDFs, discount comparisons, an anonymous B2B marketplace, and admin-controlled registration and oversight.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
